@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+
+        <h1 id="typing"></h1>
+
+        <p>Welcome to my first website!</p>
+
+        <button onclick="showMessage()">
+            Click Me
+        </button>
+
+        <p id="message"></p>
+
+        <br>
+
+        <button onclick="toggleTheme()">
+            🌙 Dark Mode
+        </button>
+
+        <br><br>
+
+        <h3 id="clock"></h3>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <img src="images/profile.jpg" alt="Profile Picture" width="200">
+
+        <p>
+            Hi! I'm <strong>Arnav Jain</strong>, a BTech CSE (AI & ML)
+            student who is learning HTML, CSS and JavaScript.
+            This is my first portfolio website, and I'm excited to
+            improve it as I learn more about web development.
+        </p>
+
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+
+        <h2>My Skills</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+        </ul>
+
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+
+        <h2>Projects</h2>
+
+        <ul>
+            <li>Calculator</li>
+            <li>Weather App</li>
+            <li>Portfolio Website</li>
+            <li>To-Do List</li>
+        </ul>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <form id="contactForm" onsubmit="submitForm(event)">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter Your Name"
+                required>
+
+            <br><br>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter Your Email"
+                required>
+
+            <br><br>
+
+            <textarea
+                rows="5"
+                cols="40"
+                placeholder="Write your message here..."
+                required></textarea>
+
+            <br><br>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <hr>
+
+        <p>© 2026 Arnav Jain. All Rights Reserved.</p>
+
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="topBtn" onclick="topFunction()">
+        ⬆
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
